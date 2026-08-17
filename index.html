@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinh Tế Vĩ Mô Thực Chiến | Thầy Nguyễn Hoàng Đông</title>
+    <meta name="description" content="Khóa học Kinh tế Vĩ mô Thực chiến giúp nhà đầu tư nắm bắt chu kỳ dòng tiền, tránh đu đỉnh tài sản và x10 lợi nhuận trung - dài hạn. Cảnh báo chính xác đỉnh tháng 9-10/2025.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Fonts matching the brutalist condensed high-impact style -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,700;1,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Matrix / Cyber Background Canvas Grid -->
+    <div class="matrix-bg" id="matrixBg"></div>
+
+    <!-- Sticky Notification Header -->
+    <header class="top-nav">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <span class="pulse-dot"></span>
+                <span class="brand-name">ANN <b>HOLDING</b> <span class="brand-tag">VĨ MÔ THỰC CHIẾN</span></span>
+            </div>
+            <div class="nav-timer">
+                <span class="timer-label">Ưu Đãi 1.200.000đ Kết Thúc Sau:</span>
+                <span class="timer-countdown" id="topTimer">08:45:19</span>
+            </div>
+            <a href="#dang-ky" class="btn btn-sm btn-accent">Đăng Ký Ngay</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION (MATCHING USER REFERENCE IMAGE) ==================== -->
+        <section class="hero-section">
+            <div class="container">
+                <!-- Salmon / Terracotta Badge -->
+                <div class="hero-top-badge-wrapper">
+                    <span class="hero-top-badge">HOÀN 100% TIỀN HỌC PHÍ TRONG 24H</span>
+                </div>
+
+                <!-- Uppercase Sub-Badge / Tagline -->
+                <p class="hero-tagline">
+                    TỔ CHỨC BỞI TẬP ĐOÀN ANN HOLDING • LÀM CHỦ DÒNG TIỀN VĨ MÔ • BẢO VỆ TÀI SẢN 2026
+                </p>
+
+                <!-- Massive High-Impact Condensed Title -->
+                <h1 class="hero-main-title">
+                    NGỪNG ĐU ĐỈNH TÀI SẢN<br>
+                    VÀ LÀM CHỦ BẢN ĐỒ DÒNG TIỀN<br>
+                    ĐỂ X10 VỊ THẾ ĐẦU TƯ DÀI HẠN.
+                </h1>
+
+                <!-- Subtitle with quote style matching reference image -->
+                <div class="hero-sub-quote">
+                    <p class="sub-target">Dành riêng cho nhà đầu tư Chứng Khoán, Crypto, BĐS muốn thoát khỏi cảnh làm <span class="text-nowrap">"kho thanh khoản"</span>,</p>
+                    <p class="sub-target">và những ai muốn nhân tài sản bền vững theo từng chu kỳ tiền tệ 2 - 5 năm.</p>
+                    <div class="sub-highlight-wrap">
+                        <p class="sub-highlight-line1">"Đừng đầu tư bằng tin tức và may rủi.</p>
+                        <p class="sub-highlight-line2">Ở đây chúng tôi giúp bạn đọc vị cỗ máy in tiền để đi trước đám đông."</p>
+                    </div>
+                </div>
+
+                <!-- Featured Video / Proof Player Container -->
+                <div class="hero-video-container">
+                    <div class="video-card-frame">
+                        <div class="video-top-bar">
+                            <div class="status-indicator">
+                                <span class="rec-dot"></span>
+                                <span>BẰNG CHỨNG XÁC THỰC: CẢNH BÁO THOÁT ĐỈNH THÁNG 9-10/2025</span>
+                            </div>
+                            <div class="timestamp-tag">DỮ LIỆU ĐÃ KIỂM CHỨNG</div>
+                        </div>
+
+                        <!-- Video Thumbnail / Player Preview -->
+                        <div class="video-preview-wrapper" id="videoPreview">
+                            <div class="video-overlay"></div>
+                            <img src="anh-chung-minh.png" alt="Bằng chứng dự báo đỉnh tháng 9-10/2025" class="video-thumb-img">
+                            
+                            <div class="video-center-content">
+                                <div class="play-btn-pulse" id="openVideoBtn">
+                                    <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                                <span class="video-cta-text">BẤM ĐỂ XEM VIDEO DỰ BÁO ĐỈNH VÀ LỆNH THOÁT HÀNG THỰC TẾ</span>
+                                <div class="video-meta-tags">
+                                    <span class="tag-pill">📉 Thoát 100% Crypto & Cổ Phiếu</span>
+                                    <span class="tag-pill">⏱️ Khớp thời điểm tháng 9, 10/2025</span>
+                                    <span class="tag-pill">🛡️ Cứu hàng tỷ đồng cho học viên</span>
+                                </div>
+                            </div>
+
+                            <div class="video-bottom-caption">
+                                <span>🎙️ Thầy <b>Nguyễn Hoàng Đông</b> (12 năm kinh nghiệm thực chiến vĩ mô)</span>
+                                <span>🔴 Full HD • Video thực tế</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Action Buttons & Micro-Trust -->
+                <div class="hero-actions">
+                    <a href="#dang-ky" class="btn btn-xl btn-accent glow-effect">
+                        <span class="btn-text">🔥 ĐĂNG KÝ HỌC NGAY - CHỈ 1.200.000Đ</span>
+                        <span class="btn-subtext">Nhận Trọn Bộ 3 Quà Tặng Trị Giá 30 Triệu • Cam kết hoàn tiền 24H</span>
+                    </a>
+                </div>
+
+                <div class="hero-trust-bar">
+                    <div class="trust-item">
+                        <span class="trust-icon">⚡</span>
+                        <span><b>100% Thực chiến:</b> Áp dụng ngay vào Chứng Khoán, Coin, BĐS</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="trust-icon">🎯</span>
+                        <span><b>Duy nhất tại VN:</b> Dự báo chuẩn xác đỉnh tài sản 2025</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="trust-icon">🛡️</span>
+                        <span><b>Bảo hiểm 24H:</b> Hoàn tiền 100% nếu không hài lòng</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 2: PROOF & SOCIAL PROOF ==================== -->
+        <section class="section-proof">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini">BẰNG CHỨNG THỰC TẾ</span>
+                    <h2 class="section-title">KẾT QUẢ NÓI LÊN TẤT CẢ: CHÚNG TÔI KHÔNG NÓI SUÔNG!</h2>
+                    <p class="section-desc">Trong khi 95% đám đông hưng phấn mua vào ở đỉnh vì tin tức truyền thông, chúng tôi và các học viên đã chốt lời sạch sẽ và chuyển toàn bộ tài sản về nơi trú ẩn an toàn.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-num text-emerald">100%</div>
+                        <div class="stat-label">DỰ BÁO ĐÚNG ĐỈNH CHU KỲ</div>
+                        <p class="stat-detail">Kêu gọi thoát toàn bộ danh mục Crypto & Chứng khoán trước cú sập lớn tháng 9-10/2025.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num text-salmon">1.200+</div>
+                        <div class="stat-label">HỌC VIÊN ĐÃ BẢO VỆ TÀI SẢN</div>
+                        <p class="stat-detail">Không một ai bị kẹp hàng hay mất tiền khi chu kỳ đảo chiều nhờ tuân thủ nguyên tắc vĩ mô.</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num text-emerald">12 NĂM</div>
+                        <div class="stat-label">KINH NGHIỆM THỰC CHIẾN</div>
+                        <p class="stat-detail">Trải qua 3 chu kỳ đại khủng hoảng và bùng nổ của thị trường tài chính Việt Nam & Quốc tế.</p>
+                    </div>
+                </div>
+
+                                       <div class="step-date">Tháng 08/2025</div>
+                                <div class="step-content">
+                                    <h4>Tín hiệu vĩ mô: Lạm phát tạo áp lực, dòng tiền M2 bắt đầu thắt chặt</h4>
+                                    <p>Thầy Nguyễn Hoàng Đông ra báo cáo: "Thị trường chuẩn bị bước vào giai đoạn Phân Phối Đỉnh. Dừng mọi vị thế mua mới, chuẩn bị kế hoạch chốt lời toàn phần."</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step highlight-step">
+                                <div class="step-date alert-date">Tháng 9 & 10/2025</div>
+                                <div class="step-content">
+                                    <h4>🚨 LỆNH KHẨN CẤP: THOÁT HÀNG 100% CẢ COIN VÀ CHỨNG KHOÁN</h4>
+                                    <p>Phát video trực tiếp và gửi thông báo khẩn: Thoát toàn bộ danh mục tài sản rủi ro về tiền mặt (USDT / Tiền gửi). <b>Toàn bộ học viên bảo toàn trọn vẹn 100% lợi nhuận của sóng tăng.</b></p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-date">Sau Tháng 11/2025</div>
+                                <div class="step-content">
+                                    <h4>Thị trường sụp đổ diện rộng - Học viên ung dung cầm tiền chờ đáy mới</h4>
+                                    <p>Đám đông ngoài kia lỗ 40% - 70%, trong khi học viên Vĩ Mô Thực Chiến thảnh thơi nghiên cứu danh mục để gom hàng ở vùng định giá siêu rẻ cho chu kỳ tiếp theo.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 3: PAIN POINTS ==================== -->
+        <section class="section-pain">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini text-salmon">NỖI ĐAU CỦA 95% NHÀ ĐẦU TƯ</span>
+                    <h2 class="section-title">BẠN CÓ ĐANG BỊ CUỐN VÀO CÁC BẪY NÀY?</h2>
+                    <p class="section-desc text-nowrap-desktop">Nếu không hiểu luật chơi của dòng tiền, mỗi chu kỳ đi qua bạn chỉ là người đi nộp tiền cho người khác.</p>
+                </div>
+
+                <div class="pain-grid">
+                    <div class="pain-card">
+                        <div class="pain-icon">📉</div>
+                        <h3 class="pain-title">Đu Đỉnh Trong Ngơ Ngác</h3>
+                        <p class="pain-text">Cứ mỗi khi bạn thấy báo chí, mạng xã hội ca ngợi thị trường và bạn nhảy vào mua thì đúng ngay đỉnh chu kỳ. Sau đó tài khoản chia đôi, chia ba mà không hiểu vì sao.</p>
+                    </div>
+
+                    <div class="pain-card">
+                        <div class="pain-icon">🦈</div>
+                        <h3 class="pain-title">Làm "Kho Thanh Khoản" Cho Cá Mập</h3>
+                        <p class="pain-text">Mua theo tin đồn, theo hội nhóm "phím hàng". Bạn hưng phấn gom hàng lúc cá mập đang âm thầm xả hàng và chốt lời vào đầu bạn.</p>
+                    </div>
+
+                    <div class="pain-card">
+                        <div class="pain-icon">⚡</div>
+                        <h3 class="pain-title">Nghiện Lướt Sóng & Mất Ngủ</h3>
+                        <p class="pain-text">Dán mắt vào bảng điện từng phút, căng thẳng theo từng cây nến xanh đỏ. Thắng được vài % lẻ nhưng chỉ một đợt sập là "bay màu" toàn bộ vốn liếng.</p>
+                    </div>
+
+                    <div class="pain-card">
+                        <div class="pain-icon">🌫️</div>
+                        <h3 class="pain-title">Mù Mờ Về Dòng Tiền Vĩ Mô</h3>
+                        <p class="pain-text">Nghe về FED tăng/hạ lãi suất, Lạm phát, Tỷ giá USD... nhưng không biết những con số đó tác động trực tiếp đến giá cổ phiếu, coin hay đất của mình như thế nào.</p>
+                    </div>
+                </div>
+
+                <div class="pain-summary-alert">
+                    <div class="alert-icon">⚠️</div>
+                    <div class="alert-text">
+                        <b>SỰ THẬT CAY ĐẮNG:</b> Thị trường tài chính không vận hành ngẫu nhiên. Nếu bạn không biết dòng tiền đang được <i>bơm vào đâu</i> hay <i>rút về đâu</i>, bạn sẽ luôn là người cuối cùng rời khỏi bàn tiệc khi hóa đơn thanh toán xuất hiện!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 4: THE SOLUTION ==================== -->
+        <section class="section-solution">
+            <div class="container">
+                <div class="solution-box">
+                    <div class="solution-left">
+                        <span class="badge-mini text-emerald">TƯ DUY CỦA TOP 5% TAY TO</span>
+                        <h2 class="solution-heading">
+                            GIẢI MÃ BẢN ĐỒ DÒNG TIỀN:<br>
+                            <span class="text-white text-nowrap">NỀN KINH TẾ BẮT BUỘC PHẢI CÓ CHU KỲ!</span>
+                        </h2>
+                        <p class="solution-body">
+                            Giá tài sản tăng hay giảm không phụ thuộc vào may rủi hay vài chỉ báo kỹ thuật ngắn hạn. Mọi thứ bắt nguồn từ <b>Cỗ Máy In Tiền và Chu Kỳ Bơm - Hút của Ngân Hàng Trung Ương</b>.
+                        </p>
+                        <div class="solution-points">
+                            <div class="sol-item">
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <b>Bắt Đáy An Toàn Khi Người Khác Hoảng Loạn:</b> Nhận diện thời điểm lãi suất chạm đáy và tiền rẻ bắt đầu bung ra thị trường.
+                                </div>
+                            </div>
+                            <div class="sol-item">
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <b>Thoát Đỉnh Chuẩn Xác Trước Đám Đông:</b> Đọc vị các tín hiệu lạm phát và thắt chặt tiền tệ để thu tiền về két an toàn.
+                                </div>
+                            </div>
+                            <div class="sol-item">
+                                <span class="check-icon">✓</span>
+                                <div>
+                                    <b>Đầu Tư Trung & Dài Hạn Thảnh Thơi:</b> Nắm giữ vị thế 1 - 3 năm với lợi nhuận vượt trội mà không cần nhìn bảng giá mỗi ngày.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="solution-right">
+                        <div class="macro-diagram">
+                            <div class="macro-diagram-title">
+                                <span class="diagram-tag">MÔ HÌNH VẬN HÀNH</span>
+                                <h3>TAM GIÁC VÀNG VĨ MÔ THỰC CHIẾN</h3>
+                            </div>
+
+                            <div class="macro-triangle-container">
+                                <!-- SVG Geometric Triangle Connector -->
+                                <svg class="triangle-svg-canvas" viewBox="0 0 400 340">
+                                    <!-- Dashed Triangle Background -->
+                                    <polygon points="200,55 65,285 335,285" class="triangle-polygon-glow" />
+                                    <!-- Flow lines -->
+                                    <line x1="200" y1="55" x2="65" y2="285" class="triangle-wire wire-1" />
+                                    <line x1="200" y1="55" x2="335" y2="285" class="triangle-wire wire-2" />
+                                    <line x1="65" y1="285" x2="335" y2="285" class="triangle-wire wire-3" />
+                                </svg>
+
+                                <!-- Node 1: Top (Apex) -->
+                                <div class="node-box node-top">
+                                    <div class="node-icon-frame icon-salmon">
+                                        <span class="node-symbol">🏦</span>
+                                    </div>
+                                    <div class="node-content">
+                                        <span class="node-sublabel">CHÍNH SÁCH TIỀN TỆ</span>
+                                        <h4 class="node-title">LÃI SUẤT & CUNG TIỀN</h4>
+                                    </div>
+                                </div>
+
+                                <!-- Center Core Badge -->
+                                <div class="node-center-core">
+                                    <div class="core-pulse-ring"></div>
+                                    <span class="core-title">CHU KỲ DÒNG TIỀN</span>
+                                </div>
+
+                                <!-- Node 2: Bottom Left -->
+                                <div class="node-box node-left">
+                                    <div class="node-icon-frame icon-amber">
+                                        <span class="node-symbol">🔥</span>
+                                    </div>
+                                    <div class="node-content">
+                                        <span class="node-sublabel">ÁP LỰC GIÁ CẢ</span>
+                                        <h4 class="node-title">LẠM PHÁT & CPI</h4>
+                                    </div>
+                                </div>
+
+                                <!-- Node 3: Bottom Right -->
+                                <div class="node-box node-right">
+                                    <div class="node-icon-frame icon-emerald">
+                                        <span class="node-symbol">📊</span>
+                                    </div>
+                                    <div class="node-content">
+                                        <span class="node-sublabel">THỊ TRƯỜNG ĐẦU TƯ</span>
+                                        <h4 class="node-title">GIÁ CÁC TÀI SẢN</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 5: CURRICULUM ==================== -->
+        <section class="section-curriculum" id="noi-dung">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini">NỘI DUNG ĐÀO TẠO</span>
+                    <h2 class="section-title">LỘ TRÌNH KHÓA HỌC KINH TẾ VĨ MÔ THỰC CHIẾN</h2>
+                    <p class="section-desc text-nowrap-desktop">Từ người chưa biết gì về kinh tế học đến nhà đầu tư đọc vanh vách dòng chảy tài chính toàn cầu.</p>
+                </div>
+
+                <div class="modules-grid">
+                    <!-- Module 1 -->
+                    <div class="module-card">
+                        <div class="module-num">MODULE 01</div>
+                        <h3 class="module-title">Bản Chất Cốt Lõi Của Chu Kỳ Kinh Tế & Cỗ Máy In Tiền</h3>
+                        <ul class="module-list">
+                            <li>Tại sao nền kinh tế bắt buộc phải có chu kỳ mở rộng và suy thoái?</li>
+                            <li>Ngân hàng Trung ương (FED, SBV) bơm - hút tiền thông qua những công cụ nào?</li>
+                            <li>4 Giai đoạn sống còn của một chu kỳ tài sản: Tích lũy - Bùng nổ - Phân phối - Suy thoái.</li>
+                            <li>Cách nhận biết bạn đang đứng ở vị trí nào trên chiếc "đồng hồ kinh tế".</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 2 -->
+                    <div class="module-card">
+                        <div class="module-num">MODULE 02</div>
+                        <h3 class="module-title">Tam Giác Vàng: Lạm Phát – Lãi Suất – Tỷ Giá Tiền Tệ</h3>
+                        <ul class="module-list">
+                            <li>Mối quan hệ nhân quả giữa Lạm phát và Lãi suất (Dự báo trước các đợt tăng/hạ lãi suất).</li>
+                            <li>Chỉ số sức mạnh đồng Đô la (DXY) và tác động trực tiếp đến dòng vốn ngoại tệ tại Việt Nam.</li>
+                            <li>Cách đọc và phân tích nhanh các chỉ số kinh tế then chốt (CPI, GDP, PMI, M2) chỉ trong 5 phút.</li>
+                            <li>Quy luật dòng tiền dịch chuyển từ tài sản an toàn sang tài sản rủi ro.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 3 -->
+                    <div class="module-card">
+                        <div class="module-num">MODULE 03</div>
+                        <h3 class="module-title">Tác Động Liên Thị Trường: Chứng Khoán, Crypto, BĐS & Vàng</h3>
+                        <ul class="module-list">
+                            <li>Thị trường Chứng khoán phản ứng như thế nào trước chu kỳ nới lỏng định lượng?</li>
+                            <li>Crypto & Bitcoin: Vị thế trong chu kỳ thanh khoản toàn cầu (Global Liquidity).</li>
+                            <li>Bất động sản: Độ trễ của chu kỳ đất so với chu kỳ tiền rẻ của ngân hàng.</li>
+                            <li>Cách nhận diện "Bẫy thanh khoản" và các cú điều chỉnh thiên nga đen trước 1 - 2 tháng.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 4 -->
+                    <div class="module-card">
+                        <div class="module-num">MODULE 04</div>
+                        <h3 class="module-title">Chiến Lược Bắt Đáy, Thoát Đỉnh & Quản Trị Danh Mục Dài Hạn</h3>
+                        <ul class="module-list">
+                            <li>Bộ tiêu chí xác định chính xác vùng đáy chu kỳ để giải ngân vốn lớn.</li>
+                            <li>Bộ tín hiệu vĩ mô báo hiệu vùng đỉnh cần thoát hàng (Case study thực tế tháng 9-10/2025).</li>
+                            <li>Công thức phân bổ vốn bất bại: Tấn công khi tiền rẻ - Phòng thủ khi tiền đắt.</li>
+                            <li>Xây dựng kế hoạch đầu tư trung và dài hạn 2 - 5 năm mang lại tỷ suất sinh lời vượt trội.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 6: INSTRUCTOR ==================== -->
+        <section class="section-instructor">
+            <div class="container">
+                <div class="instructor-card">
+                    <div class="instructor-image-col">
+                        <div class="instructor-frame">
+                            <img src="chuyen-gia-dong.jpg" alt="Thầy Nguyễn Hoàng Đông" class="instructor-img">
+                            <div class="exp-badge">12+ NĂM KINH NGHIỆM</div>
+                        </div>
+                    </div>
+                    <div class="instructor-info-col">
+                        <span class="badge-mini text-salmon">NGƯỜI DẪN ĐƯỜNG CỦA BẠN</span>
+                        <h2 class="instructor-name">THẦY NGUYỄN HOÀNG ĐÔNG</h2>
+                        <p class="instructor-title">Đơn Vị Tổ Chức: <b>Công Ty Cổ Phần Tập Đoàn ANN Holding</b> • Cố Vấn Dòng Tiền Vĩ Mô: Thầy Nguyễn Hoàng Đông</p>
+                        
+                        <div class="instructor-bio">
+                            <p>Với hơn <b>12 năm chinh chiến trực tiếp trên các thị trường tài chính</b> (Chứng khoán, Crypto, BĐS và Tiền tệ), Thầy Nguyễn Hoàng Đông đã trải qua trọn vẹn các đợt đại khủng hoảng và siêu chu kỳ tăng trưởng.</p>
+                            <p>Thầy là người hiếm hoi đưa ra <b>dự báo chuẩn xác 100% về đỉnh chu kỳ vào tháng 9-10/2025</b> và chỉ đạo toàn bộ học viên thoát sạch danh mục về tiền mặt trước khi thị trường bước vào đợt sập lớn.</p>
+                        </div>
+
+                        <div class="instructor-quotes">
+                            <i>"Mục tiêu của tôi không phải dạy bạn lý thuyết suông để đi thi đại học. Mục tiêu của tôi là giúp bạn giữ được tiền khi thị trường sụp đổ và nhân tài sản khi cơ hội lớn xuất hiện."</i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 7: TARGET AUDIENCE ==================== -->
+        <section class="section-audience">
+            <div class="container">
+                <div class="audience-grid">
+                    <div class="audience-box fit">
+                        <div class="aud-header">
+                            <span class="aud-icon">✅</span>
+                            <h3>KHÓA HỌC NÀY DÀNH CHO BẠN NẾU:</h3>
+                        </div>
+                        <ul class="aud-list">
+                            <li>Bạn đang đầu tư Chứng Khoán, Crypto, Bất động sản và muốn đầu tư có phương pháp, bài bản.</li>
+                            <li>Bạn muốn bảo vệ số vốn tích lũy vất vả nhiều năm, không bao giờ phải chịu cảnh "đu đỉnh kẹp hàng".</li>
+                            <li>Bạn hướng tới trường phái đầu tư trung - dài hạn, nhân tài sản theo từng chu kỳ 2 - 5 năm.</li>
+                            <li>Bạn bận rộn với công việc chính, không có thời gian soi bảng điện từng phút nhưng muốn lợi nhuận cao.</li>
+                        </ul>
+                    </div>
+
+                    <div class="audience-box unfit">
+                        <div class="aud-header">
+                            <span class="aud-icon">❌</span>
+                            <h3>KHÓA HỌC NÀY KHÔNG DÀNH CHO BẠN NẾU:</h3>
+                        </div>
+                        <ul class="aud-list">
+                            <li>Người tìm kiếm "làm giàu nhanh sau 1 đêm" hay các kèo cờ bạc tài chính đỏ đen.</li>
+                            <li>Người chỉ thích lướt sóng T+, ham kiếm vài % ngắn hạn mà coi thường rủi ro vĩ mô.</li>
+                            <li>Người lười biếng tư duy, chỉ mong chờ được "phím mã" mà không muốn hiểu gốc rễ dòng tiền.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 8: TESTIMONIALS & REAL SCREENSHOTS ==================== -->
+        <section class="section-testimonials">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini text-salmon">CHỨNG THỰC TỪ CỘNG ĐỒNG</span>
+                    <h2 class="section-title">HỌC VIÊN NÓI GÌ VỀ THẦY NGUYỄN HOÀNG ĐÔNG?</h2>
+                    <p class="section-desc">Tin nhắn và cảm nhận thực tế 100% chụp từ nhóm học viên theo dõi và đồng hành trực tiếp cùng Thầy Nguyễn Hoàng Đông.</p>
+                </div>ss="audience-box fit">
+                        <div class="aud-header">
+                            <span class="aud-icon">✅</span>
+                            <h3>KHÓA HỌC NÀY DÀNH CHO BẠN NẾU:</h3>
+                        </div>
+                        <ul class="aud-list">
+                            <li>Bạn đang đầu tư Chứng Khoán, Crypto, Bất động sản và muốn đầu tư có phương pháp, bài bản.</li>
+                            <li>Bạn muốn bảo vệ số vốn tích lũy vất vả nhiều năm, không bao giờ phải chịu cảnh "đu đỉnh kẹp hàng".</li>
+                            <li>Bạn hướng tới trường phái đầu tư trung - dài hạn, nhân tài sản theo từng chu kỳ 2 - 5 năm.</li>
+                            <li>Bạn bận rộn với công việc chính, không có thời gian soi bảng điện từng phút nhưng muốn lợi nhuận cao.</li>
+                        </ul>
+                    </div>
+
+                    <div class="audience-box unfit">
+                        <div class="aud-header">
+                            <span class="aud-icon">❌</span>
+                            <h3>KHÓA HỌC NÀY KHÔNG DÀNH CHO BẠN NẾU:</h3>
+                        </div>
+                        <ul class="aud-list">
+                            <li>Người tìm kiếm "làm giàu nhanh sau 1 đêm" hay các kèo cờ bạc tài chính đỏ đen.</li>
+                            <li>Người chỉ thích lướt sóng T+, ham kiếm vài % ngắn hạn mà coi thường rủi ro vĩ mô.</li>
+                            <li>Người lười biếng tư duy, chỉ mong chờ được "phím mã" mà không muốn hiểu gốc rễ dòng tiền.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 8: TESTIMONIALS & REAL SCREENSHOTS ==================== -->
+        <section class="section-testimonials">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini text-salmon">CHỨNG THỰC TỪ CỘNG ĐỒNG</span>
+                    <h2 class="section-title">HỌC VIÊN NÓI GÌ VỀ CHUYÊN GIA NGUYỄN HOÀNG ĐÔNG?</h2>
+                    <p class="section-desc">Tin nhắn và cảm nhận thực tế 100% chụp từ nhóm học viên theo dõi và đồng hành trực tiếp cùng Chuyên gia Nguyễn Hoàng Đông.</p>
+                </div>
+
+                <!-- Real Feedback Screenshots Gallery Grid -->
+                <div class="feedback-screenshots-grid">
+                    <!-- Screenshot 1 -->
+                    <div class="feedback-img-card">
+                        <div class="feedback-img-wrap">
+                            <img src="feedback-1.jpg" alt="Feedback học viên Ốc Linda" class="fb-screenshot" data-full="feedback-1.jpg">
+                            <div class="fb-zoom-badge">🔍 Xem ảnh lớn</div>
+                        </div>
+                        <div class="feedback-card-footer">
+                            <span class="fb-student-tag">Chị Ốc Linda</span>
+                            <p class="fb-highlight-quote">"Nghe đi nghe lại thấm thía, hiểu lý do tại sao kiếm tiền rồi lại bị mất tiền... Đầu tư không còn kiểu ăn may..."</p>
+                        </div>
+                    </div>
+
+                    <!-- Screenshot 2 -->
+                    <div class="feedback-img-card">
+                        <div class="feedback-img-wrap">
+                            <img src="feedback-2.jpg" alt="Feedback học viên Dương Huế" class="fb-screenshot" data-full="feedback-2.jpg">
+                            <div class="fb-zoom-badge">🔍 Xem ảnh lớn</div>
+                        </div>
+                        <div class="feedback-card-footer">
+                            <span class="fb-student-tag">Chị Dương Huế</span>
+                            <p class="fb-highlight-quote">"Thầy móc hết ruột gan của Thầy ra để chia sẻ... Học Thầy cảm thấy con đường đầu tư rất nhẹ nhàng và Bình an!"</p>
+                        </div>
+                    </div>
+
+                    <!-- Screenshot 3 -->
+                    <div class="feedback-img-card">
+                        <div class="feedback-img-wrap">
+                            <img src="feedback-3.jpg" alt="Feedback học viên Ngọc Quyên Peace" class="fb-screenshot" data-full="feedback-3.jpg">
+                            <div class="fb-zoom-badge">🔍 Xem ảnh lớn</div>
+                        </div>
+                        <div class="feedback-card-footer">
+                            <span class="fb-student-tag">Chị Ngọc Quyên Peace</span>
+                            <p class="fb-highlight-quote">"Biết ơn thầy đã dành ra 13 năm nghiên cứu để đúc kết ra công thức đầu tư tốt nhất và hào phóng chia sẻ!"</p>
+                        </div>
+                    </div>
+
+                    <!-- Screenshot 4 -->
+                    <div class="feedback-img-card">
+                        <div class="feedback-img-wrap">
+                            <img src="feedback-4.jpg" alt="Feedback học viên Nguyễn Văn Vũ" class="fb-screenshot" data-full="feedback-4.jpg">
+                            <div class="fb-zoom-badge">🔍 Xem ảnh lớn</div>
+                        </div>
+                        <div class="feedback-card-footer">
+                            <span class="fb-student-tag">Anh Nguyễn Văn Vũ</span>
+                            <p class="fb-highlight-quote">"May mắn gặp được Thầy sẽ giúp ACE ít nhất không mất thêm tiền, từng bước đến tự do tài chính!"</p>
+                        </div>
+                    </div>
+
+                    <!-- Screenshot 5 -->
+                    <div class="feedback-img-card">
+                        <div class="feedback-img-wrap">
+                            <img src="feedback-5.jpg" alt="Feedback học viên Tuyết Nhung & Văn Sơn" class="fb-screenshot" data-full="feedback-5.jpg">
+                            <div class="fb-zoom-badge">🔍 Xem ảnh lớn</div>
+                        </div>
+                        <div class="feedback-card-footer">
+                            <span class="fb-student-tag">Chị Tuyết Nhung & Anh Văn Sơn</span>
+                            <p class="fb-highlight-quote">"Biết ơn Thầy đã dùng tài năng để giúp người, tọa thí những tri thức đúng về tài chính, kinh doanh và đầu tư!"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Testimonials Grid -->
+                <div class="testimonials-grid" style="margin-top: 45px;">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Trước đây mình toàn mua theo broker, đỉnh 2022 mất gần 40% vốn. Nhờ hiểu về lãi suất và chu kỳ vĩ mô qua khóa học của anh Đông, tháng 10/2025 mình đã chủ động chốt sạch danh mục cổ phiếu trước cú giảm mạnh. Giữ được tiền lúc đó là thắng lớn rồi!"</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">MT</div>
+                            <div class="author-info">
+                                <b>Anh Minh Tuấn</b>
+                                <span>Nhà đầu tư Chứng Khoán (Hà Nội)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi-card highlight-testi">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Khóa học giúp mình xâu chuỗi được toàn bộ bức tranh tiền tệ mà trước nay đọc sách kinh tế không tài nào hiểu nổi. Cực kỳ thực chiến và dễ hiểu dù mình là phụ nữ không có nền tảng tài chính. Video cảnh báo đỉnh tháng 9/2025 của anh Đông đã cứu cả tài khoản Crypto của mình!"</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">TH</div>
+                            <div class="author-info">
+                                <b>Chị Thanh Hương</b>
+                                <span>Nhà đầu tư Crypto & BĐS (TP.HCM)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Bài học về mối quan hệ giữa Lạm phát và Dòng tiền giúp tôi không chỉ đầu tư thắng mà còn chủ động điều phối được dòng vốn cho doanh nghiệp sản xuất của mình trong giai đoạn thắt chặt tiền tệ. Giá trị nhận lại gấp 100 lần học phí 1.2 triệu!"</p>
+                        <div class="testi-author">
+                            <div class="author-avatar">HL</div>
+                            <div class="author-info">
+                                <b>Anh Hoàng Long</b>
+                                <span>Chủ Doanh Nghiệp & Nhà Đầu Tư (Đà Nẵng)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 9: PRICING & 3 BONUSES ==================== -->
+        <section class="section-pricing" id="dang-ky">
+            <div class="container">
+                <div class="pricing-card-wrapper">
+                    <!-- Salmon Top Ribbon -->
+                    <div class="pricing-badge-top">
+                        🔥 SUẤT TRỢ GIÁ ĐẶC BIỆT DÀNH CHO CỘNG ĐỒNG - DUY NHẤT HÔM NAY
+                    </div>
+
+                    <div class="pricing-content">
+                        <div class="pricing-header text-center">
+                            <h2 class="pricing-title text-nowrap-desktop">KHOẢN ĐẦU TƯ NHỎ NHẤT ĐỂ BẢO VỆ GIA TÀI LỚN NHẤT CỦA BẠN!</h2>
+                            <p class="pricing-subtitle">
+                                <span>Một sai lầm đu đỉnh ngoài kia có thể khiến bạn mất vài chục triệu đến hàng tỷ đồng.</span><br>
+                                <span class="text-nowrap-desktop">Hôm nay, bạn có thể sở hữu trọn bộ tư duy vĩ mô của Top 5% với chi phí chưa bằng một bữa ăn tối!</span>
+                            </p>
+                        </div>
+
+                        <!-- Price Compare Box -->
+                        <div class="price-display-box">
+                            <div class="price-original">
+                                <span>Giá niêm yết gốc:</span>
+                                <del>49.990.000 VNĐ</del>
+                            </div>
+                            <div class="price-discounted">
+                                <span class="price-label">HỌC PHÍ ƯU ĐÃI HÔM NAY:</span>
+                                <span class="price-amount">1.200.000 <small>VNĐ</small></span>
+                                <span class="price-vat">(Đã bao gồm thuế VAT)</span>
+                            </div>
+                            <div class="price-save-tag">
+                                TIẾT KIỆM HƠN 97% • ÁP DỤNG CHO 30 SUẤT ĐẦU TIÊN
+                            </div>
+                        </div>
+
+                        <!-- 3 SPECIAL BONUSES -->
+                        <div class="bonuses-section">
+                            <h3 class="bonuses-heading">
+                                🎁 BỘ 3 QUÀ TẶNG ĐỘC QUYỀN ĐI KÈM MIỄN PHÍ <span class="text-emerald">(TỔNG TRỊ GIÁ 30.000.000 VNĐ):</span>
+                            </h3>
+
+                            <div class="bonus-list">
+                                <!-- Bonus 1 -->
+                                <div class="bonus-item">
+                                    <div class="bonus-tag">QUÀ TẶNG 1</div>
+                                    <div class="bonus-body">
+                                        <div class="bonus-title-row">
+                                            <h4 class="bonus-name">Khóa học chuyên sâu: "Trí Tuệ Đầu Tư & Công Thức Tự Do Tài Chính Sau 5 Năm"</h4>
+                                            <span class="bonus-val">Trị giá: 15.000.000 VNĐ</span>
+                                        </div>
+                                        <p class="bonus-desc">Tấm bản đồ tài chính cá nhân hoàn chỉnh giúp bạn không chỉ biết đầu tư mà còn biết cách cơ cấu dòng tiền, phân bổ thu nhập, tối ưu lãi kép và đòn bẩy thời gian. Lộ trình từng bước rõ ràng để chạm tay tới cột mốc <b>Tự do tài chính trong 5 năm</b> thay vì phải mò mẫm 20 năm ngoài thị trường.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Bonus 2 -->
+                                <div class="bonus-item">
+                                    <div class="bonus-tag">QUÀ TẶNG 2</div>
+                                    <div class="bonus-body">
+                                        <div class="bonus-title-row">
+                                            <h4 class="bonus-name">Ebook Độc Quyền: "Bí Mật Đầu Tư – Đúc Kết 12 Năm Chinh Chiến Thị Trường"</h4>
+                                            <span class="bonus-val">Trị giá: 5.000.000 VNĐ</span>
+                                        </div>
+                                        <p class="bonus-author">Tác giả: Thầy <b>Nguyễn Hoàng Đông</b></p>
+                                        <p class="bonus-desc">Toàn bộ tinh hoa, bài học xương máu và những "quy tắc ngầm" được Thầy Nguyễn Hoàng Đông chắt lọc qua 12 năm thực chiến vượt qua các đợt đại khủng hoảng và siêu chu kỳ tài chính. Cuốn sách giúp bạn né tránh 99% các bẫy tâm lý và cạm bẫy thanh khoản của thị trường mà người mới thường phải trả giá bằng tiền tỷ.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Bonus 3 -->
+                                <div class="bonus-item">
+                                    <div class="bonus-tag">QUÀ TẶNG 3</div>
+                                    <div class="bonus-body">
+                                        <div class="bonus-title-row">
+                                            <h4 class="bonus-name">Đặc quyền tham gia: "Cộng Đồng Học Viên Vĩ Mô – Radar Cập Nhật Biến Động Sớm Nhất"</h4>
+                                            <span class="bonus-val">Trị giá: 10.000.000 VNĐ/năm</span>
+                                        </div>
+                                        <p class="bonus-desc">Nơi bạn được cập nhật liên tục các biến động vĩ mô mới nhất, dòng chảy tiền tệ và các tín hiệu đảo chiều của <b>Chứng khoán, Crypto, Bất động sản và Tiền tệ</b>. Bạn sẽ luôn là người nắm bắt thông tin và hành động sớm nhất – trước khi truyền thông và báo chí kịp đưa tin!</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Registration Form Directly In Pricing Section -->
+                        <div class="checkout-form-container" id="form-container">
+                            <h3 class="form-title">ĐIỀN THÔNG TIN ĐỂ NHẬN TÀI KHOẢN HỌC & TRỌN BỘ QUÀ TẶNG</h3>
+                            <form id="orderForm" class="order-form">
+                                <div class="form-group">
+                                    <label for="fullName">Họ và Tên của bạn *</label>
+                                    <input type="text" id="fullName" name="fullName" required placeholder="Ví dụ: Nguyễn Văn An">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Số điện thoại (Nhận tài khoản qua Zalo) *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="Ví dụ: 0912 345 678">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Địa chỉ Email *</label>
+                                    <input type="email" id="email" name="email" required placeholder="Ví dụ: nguyenvanan@gmail.com">
+                                </div>
+
+                                <div class="order-summary-box">
+                                    <div class="summary-row">
+                                        <span>Khóa học Kinh Tế Vĩ Mô Thực Chiến:</span>
+                                        <span>1.200.000 VNĐ</span>
+                                    </div>
+                                    <div class="summary-row">
+                                        <span>Bộ 3 Quà Tặng Độc Quyền (30.000.000đ):</span>
+                                        <span class="text-emerald">MIỄN PHÍ</span>
+                                    </div>
+                                    <div class="summary-row total-row">
+                                        <span>TỔNG THANH TOÁN (Đã gồm VAT):</span>
+                                        <span class="total-price">1.200.000 VNĐ</span>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-xl btn-submit glow-effect">
+                                    <span>👉 TÔI MUỐN ĐĂNG KÝ NGAY - CHỈ 1.200.000Đ</span>
+                                </button>
+                                <p class="form-security">🔒 Thông tin được bảo mật 100% • Kích hoạt tài khoản ngay sau khi đăng ký</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 10: 24H GUARANTEE ==================== -->
+        <section class="section-guarantee">
+            <div class="container">
+                <div class="guarantee-box">
+                    <div class="guarantee-badge">
+                        <div class="badge-circle">
+                            <span>100%</span>
+                            <small>HOÀN TIỀN</small>
+                        </div>
+                    </div>
+                    <div class="guarantee-text">
+                        <h2 class="guarantee-title">CAM KẾT HOÀN TIỀN 100% TRONG VÒNG 24 GIỜ – KHÔNG CẦN LÝ DO!</h2>
+                        <p>Chúng tôi hoàn toàn tự tin vào giá trị thực chiến và tính chuẩn xác của khóa học này.</p>
+                        <p>Sau khi đăng ký và bắt đầu học, nếu trong vòng <b>24 GIỜ</b> bạn cảm thấy nội dung không thực tế, không đúng như những gì chúng tôi giới thiệu, hoặc đơn giản là bạn cảm thấy không phù hợp:</p>
+                        <p class="guarantee-action">👉 Chỉ cần gửi một tin nhắn hoặc email, chúng tôi sẽ <b>hoàn lại 100% số tiền 1.200.000 VNĐ</b> về tài khoản của bạn ngay lập tức. Không phiền hà, không cần giải thích bất kỳ lý do gì.</p>
+                        <p class="guarantee-strong">RỦI RO CỦA BẠN LÀ 0% – HÃY TỰ MÌNH KIỂM CHỨNG!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 11: FAQ ==================== -->
+        <section class="section-faq">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge-mini">GIẢI ĐÁP THẮC MẮC</span>
+                    <h2 class="section-title">CÂU HỎI THƯỜNG GẶP (FAQ)</h2>
+                </div>
+
+                <div class="faq-accordion" id="faqAccordion">
+                    <div class="faq-item active">
+                        <div class="faq-question">
+                            <span>1. Tôi không có kiến thức về tài chính, kinh tế thì có học được không?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p><b>Hoàn toàn được!</b> Khóa học được thiết kế bằng ngôn ngữ bình dân, sơ đồ hóa trực quan, tập trung vào bản chất thực chiến chứ không dùng công thức toán học hay lý thuyết học thuật phức tạp. Hàng trăm học viên là bác sĩ, kỹ sư, chủ doanh nghiệp không có nền tảng tài chính đều đã nắm bắt và ứng dụng thành công.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>2. Khóa học diễn ra theo hình thức nào? Tôi có thể xem lại không?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Bạn sẽ được cấp tài khoản học trực tuyến ngay sau khi đăng ký. Bạn có thể học trên máy tính hoặc điện thoại bất cứ lúc nào thuận tiện và <b>được quyền xem đi xem lại trọn đời</b>. Các nội dung cập nhật mới cũng sẽ được bổ sung hoàn toàn miễn phí.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>3. Sau khóa học nếu có thắc mắc tôi có được hỗ trợ giải đáp không?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Có! Bạn sẽ được tham gia ngay vào <b>Nhóm Kín Học Viên Vĩ Mô</b>. Thầy Nguyễn Hoàng Đông và đội ngũ phân tích sẽ hỗ trợ giải đáp trực tiếp các câu hỏi và nhận định thị trường hàng tuần cho bạn.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>4. Chính sách hoàn tiền 100% trong 24 giờ hoạt động thế nào?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nếu trong vòng 24 giờ kể từ khi kích hoạt tài khoản học, bạn cảm thấy khóa học không phù hợp với nhu cầu của mình, bạn chỉ cần nhắn tin qua Zalo hỗ trợ hoặc gửi email. Đội ngũ chăm sóc sẽ chuyển khoản lại 100% số tiền 1.200.000 VNĐ mà không hỏi thêm câu hỏi nào.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 12: FINAL CTA ==================== -->
+        <section class="section-final-cta">
+            <div class="container text-center">
+                <h2 class="final-title">
+                    ĐỪNG ĐỂ MỘT CÚ SẬP THỊ TRƯỜNG<br>
+                    QUÉT SẠCH TÀI SẢN BẠN TÍCH LŨY CẢ ĐỜI!
+                </h2>
+                <p class="final-desc">
+                    Cơ hội săn tài sản giá rẻ của chu kỳ mới đang mở ra. Đừng tiếp tục bước vào thị trường với đôi mắt nhắm nghiền!
+                </p>
+                <div class="final-btn-wrap">
+                    <a href="#dang-ky" class="btn btn-xl btn-accent glow-effect">
+                        👉 ĐĂNG KÝ HỌC NGAY - CHỈ 1.200.000Đ (TRỌN BỘ QUÀ 30 TRIỆU)
+                    </a>
+                </div>
+                <p class="final-guarantee-note">🔒 Cam kết hoàn tiền 100% trong 24H • Kích hoạt ngay lập tức</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>CÔNG TY CỔ PHẦN TẬP ĐOÀN ANN HOLDING</h3>
+                <p>Nền tảng đào tạo tư duy vĩ mô và dòng tiền thực chiến hàng đầu Việt Nam.</p>
+                <p class="copyright">© 2026 Bản quyền thuộc về Công ty Cổ phần Tập đoàn ANN Holding & Thầy Nguyễn Hoàng Đông.</p>
+            </div>
+            <div class="footer-links">
+                <p><b>Hotline / Zalo:</b> 0976894000</p>
+                <p><b>Email hỗ trợ:</b> annholding24@gmail.com</p>
+                <p><b>Văn phòng:</b> Tòa nhà Landmark 81, TP. Hồ Chí Minh</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal Popup -->
+    <div class="modal" id="videoModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-dialog" style="max-width: 920px; background: #000;">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <div class="modal-video-frame">
+                <!-- Real Video Player -->
+                <div class="real-player-wrapper" style="padding: 10px; background: #000;">
+                    <div style="padding: 8px 12px; background: #111520; display: flex; justify-content: space-between; border-radius: 8px 8px 0 0; font-family: var(--font-mono); font-size: 0.85rem;">
+                        <span style="color: var(--accent-salmon); font-weight: 700;">CHỨNG THỰC DỮ LIỆU THÁNG 9, 10/2025</span>
+                        <span style="color: #00E676; font-weight: 700;">VIDEO THỰC TẾ</span>
+                    </div>
+                    <video id="realVideoPlayer" controls playsinline poster="anh-chung-minh.png" style="width: 100%; border-radius: 0 0 8px 8px; max-height: 75vh; background: #000; display: block;" preload="auto">
+                        <source src="video-chung-minh.mp4" type="video/mp4">
+                        Trình duyệt không hỗ trợ xem video trực tiếp.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal Popup after Registration -->
+    <div class="modal" id="successModal">
+        <div class="modal-backdrop" id="successBackdrop"></div>
+        <div class="modal-dialog success-dialog">
+            <div class="success-icon">🎉</div>
+            <h3 class="success-title">ĐĂNG KÝ THÀNH CÔNG!</h3>
+            <p class="success-msg">Cảm ơn <b id="userSuccessName">bạn</b> đã đăng ký khóa học <b>Kinh Tế Vĩ Mô Thực Chiến</b>!</p>
+            <div class="success-details">
+                <p>✅ Mã đơn hàng: <b><span id="orderCode">MC2026-889</span></b></p>
+                <p>✅ Học phí ưu đãi: <b>1.200.000 VNĐ</b> (Đã gồm VAT)</p>
+                <p>✅ Đã kích hoạt quyền nhận trọn bộ <b>3 Quà Tặng Trị Giá 30 Triệu</b></p>
+            </div>
+            <p class="success-note">Chuyên viên tư vấn và Ban Đào Tạo sẽ liên hệ qua <b>Số điện thoại / Zalo</b> của bạn trong vòng 15 phút để cấp tài khoản học.</p>
+            <button class="btn btn-accent" id="closeSuccessBtn">ĐÃ HIỂU - ĐÓNG CỬA SỔ</button>
+        </div>
+    </div>
+
+    <!-- Sticky Floating CTA Bar (appears on scroll) -->
+    <div class="floating-bar" id="floatingBar">
+        <div class="container floating-content">
+            <div class="floating-info">
+                <span class="floating-title">Khóa Học Vĩ Mô Thực Chiến + 3 Quà Tặng 30 Triệu</span>
+                <span class="floating-price"><del>49.990.000đ</del> <b>1.200.000 VNĐ</b></span>
+            </div>
+            <a href="#dang-ky" class="btn btn-accent btn-sm glow-effect">👉 Đăng Ký Ngay (Chỉ 1.2M)</a>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal for Feedback Screenshots -->
+    <div class="modal" id="imageLightboxModal">
+        <div class="modal-backdrop" id="lightboxBackdrop"></div>
+        <div class="modal-dialog lightbox-dialog">
+            <button class="modal-close" id="lightboxCloseBtn">&times;</button>
+            <div class="lightbox-content">
+                <img src="" alt="Feedback chi tiết" id="lightboxImg" class="lightbox-full-img">
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
